@@ -1,0 +1,33 @@
+@font-face{font-family:Manrope;font-weight:500;src:url(/manrope-Medium.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;font-weight:700;src:url(/manrope-Bold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;font-weight:800;src:url(/manrope-ExtraBold.woff2) format("woff2");font-display:swap}
+:root{--grafite:#16181D;--claro:#F5F5F5;--branco:#fff;--texto:#16181D;--texto-2:#525252;--borda:#E3E3E3;--foco:#F2541B}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:500 17px/1.6 Manrope,system-ui,sans-serif;color:var(--texto);background:var(--claro)}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--foco);outline-offset:4px;border-radius:4px}
+.faixa{width:min(1040px,100% - 48px);margin-inline:auto}
+.topo{background:var(--grafite);color:var(--claro)}
+.topo img{display:block;height:36px;width:auto}
+.inicio .topo .faixa{display:flex;align-items:flex-start;flex-direction:column;justify-content:space-between;gap:88px;min-height:min(68vh,600px);padding-block:40px 72px}
+h1{font-size:clamp(40px,7.6vw,80px);line-height:1.04;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.inicio h1 span{display:block}
+.resumo{max-width:34em;margin-top:28px;font-size:19px;color:#C4C4C6}
+.dados{display:grid;grid-template-columns:1fr 2fr;gap:32px 48px;padding-block:72px}
+h2{font-size:26px;line-height:1.25;letter-spacing:-.015em;font-weight:700}
+dl{border-top:1px solid var(--borda)}
+dl div{display:grid;grid-template-columns:140px 1fr;gap:4px 24px;padding-block:16px;border-bottom:1px solid var(--borda)}
+dt{color:var(--texto-2)}
+dd{font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--borda);padding-block:28px;font-size:15px;color:var(--texto-2)}
+footer .faixa{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.politica .topo .faixa{padding-block:28px}
+.texto{max-width:720px;padding-block:64px 80px}
+.texto h1{font-size:clamp(32px,5vw,44px);line-height:1.12;letter-spacing:-.025em}
+.texto h2{font-size:21px;margin-top:40px}
+.texto p,.texto ul{margin-top:12px}
+.texto ul{padding-left:22px}
+.texto li+li{margin-top:6px}
+.data{color:var(--texto-2)}
+@media(max-width:720px){.dados{grid-template-columns:1fr;padding-block:48px}dl div{grid-template-columns:1fr}.inicio .topo .faixa{padding-block:28px 48px}}
